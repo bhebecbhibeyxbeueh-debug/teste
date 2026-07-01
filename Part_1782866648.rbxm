@@ -1,0 +1,18 @@
+<roblox class="Part" name="Part">
+  <property name="Reflectance" type="number">0</property>
+  <property name="CanCollide" type="boolean">true</property>
+  <property name="Color" type="Color3">0.407843,0.341176,0.243137</property>
+  <property name="CFrame" type="CFrame">-4563.86181640625,8.339540481567383,55923.43359375,0,0,-1,0,1,0,1,0,0</property>
+  <property name="Transparency" type="number">0</property>
+  <property name="BrickColor" type="int">108</property>
+  <property name="Position" type="Vector3">-4563.86,8.33954,55923.4</property>
+  <property name="Material" type="int">512</property>
+  <property name="Anchored" type="boolean">true</property>
+  <property name="Size" type="Vector3">71.3702,0.866072,128.005</property>
+  <roblox class="Texture" name="Texture">
+    <property name="Face" type="int">1</property>
+    <property name="Texture" type="string">rbxassetid://11067991468</property>
+  </roblox>
+  <roblox class="SelectionBox" name="SelectionBox">
+  </roblox>
+</roblox>
